@@ -1,0 +1,140 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "DM Sans", sans-serif;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 125px;
+  padding-left: 30px;
+  padding-right: 30px;
+  overflow: hidden;
+}
+
+.nav-logo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.nav-logo:hover {
+  cursor: pointer;
+}
+
+.nav-links > ul {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  list-style: none;
+  gap: 46px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #000;
+  font-weight: 500;
+  font-size: 17.16px;
+}
+
+.nav-links a:hover {
+  color: #75bf7a;
+  text-decoration: underline;
+  transition: all 0.3s ease-in-out;
+}
+
+.nav-links button {
+  background-color: #75bf7a;
+  border-radius: 5.95px;
+  padding-top: 12px;
+  padding-bottom: 11px;
+  padding-left: 28px;
+  padding-right: 27px;
+  border: none;
+  color: #fff;
+  font-weight: 500;
+  font-size: 22px;
+}
+
+.nav-links button:hover {
+  cursor: pointer;
+  background-color: #4b934b;
+  transition: all 0.3s ease-in-out;
+}
+
+.hero-sec-main-div {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  flex-wrap: wrap;
+  height: 70vh;
+}
+
+.hero-cont-one {
+  width: 553px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero-cont-one h1 {
+  font-weight: 800;
+  font-size: 60.73px;
+  line-height: 65.91px;
+  padding-top: 108.17px;
+}
+
+.hero-cont-one p {
+  padding-top: 27px;
+  padding-bottom: 62px;
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 28px;
+  color: #9e9da2;
+}
+
+.hero-btn-div {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+}
+
+.hero-btn-div button {
+  background-color: #000;
+  color: #fff;
+  font-weight: 800;
+  font-size: 24.6px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-top: 12px;
+  padding-bottom: 14px;
+  padding-right: 32px;
+  padding-left: 32px;
+  border: none;
+}
+
+.hero-btn-div button:hover {
+  background-color: #000000e7;
+  cursor: pointer;
+  transition: background-color 0.3s ease-in-out;
+}
+
+.hero-btn-div img {
+  padding-right: 10px;
+}
+
+.hero-cont-two {
+  width: 553px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
