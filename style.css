@@ -7,13 +7,16 @@
   font-family: "DM Sans", sans-serif;
 }
 
+body {
+  padding-left: 80px;
+  padding-right: 80px;
+}
+
 .header {
   display: flex;
   justify-content: space-between;
   align-items: center;
   height: 125px;
-  padding-left: 30px;
-  padding-right: 30px;
   overflow: hidden;
 }
 
@@ -67,74 +70,163 @@
   transition: all 0.3s ease-in-out;
 }
 
+
+/* X ---------------------------------- X ---------------------------------- X ---------------------------------- X ---------------------------------- X   */
+
+/* Hero Sec  */
+
 .hero-sec-main-div {
   display: flex;
-  justify-content: space-around;
+  justify-content: space-between;
   align-items: center;
-  flex-wrap: wrap;
-  height: 70vh;
 }
 
 .hero-cont-one {
-  width: 553px;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
+  max-width: 620px;
 }
 
 .hero-cont-one h1 {
+  padding-top: 125px;
+  font-size: 64px;
   font-weight: 800;
-  font-size: 60.73px;
-  line-height: 65.91px;
-  padding-top: 108.17px;
+  line-height: 1.1;
+  margin-bottom: 30px;
 }
 
 .hero-cont-one p {
-  padding-top: 27px;
-  padding-bottom: 62px;
-  font-weight: 500;
-  font-size: 24px;
-  line-height: 28px;
+  font-size: 22px;
+  line-height: 1.5;
   color: #9e9da2;
+  margin-bottom: 45px;
 }
 
 .hero-btn-div {
   display: flex;
-  justify-content: center;
-  align-items: center;
-  gap: 30px;
+  justify-content: space-between;
+  margin-right: 10px;
 }
 
 .hero-btn-div button {
   background-color: #000;
   color: #fff;
-  font-weight: 800;
-  font-size: 24.6px;
-  display: flex;
-  justify-content: center;
-  align-items: center;
+  border: none;
   padding-top: 12px;
   padding-bottom: 14px;
   padding-right: 32px;
   padding-left: 32px;
-  border: none;
+  font-size: 24.6px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 12px;
 }
 
 .hero-btn-div button:hover {
-  background-color: #000000e7;
+  background-color: #000000e0;
   cursor: pointer;
   transition: background-color 0.3s ease-in-out;
 }
 
-.hero-btn-div img {
-  padding-right: 10px;
+.hero-cont-two {
+  max-width: 620px;
+  display: flex;
+  align-items: start;
 }
 
-.hero-cont-two {
+.hero-cont-two img {
   width: 553px;
+  max-width: 100%;
+}
+
+/* X ---------------------------------- X ---------------------------------- X ---------------------------------- X ---------------------------------- X   */
+
+/* Section 02 */
+
+.sec-two {
+  height: 166px;
+  background-color: #75bf7a;
+  margin-top: 85px;
+  margin-bottom: 128px;
+  border-radius: 10px;
   display: flex;
-  flex-direction: column;
   justify-content: center;
   align-items: center;
+}
+
+.sec-two > p {
+  width: 246px;
+  font-size: 24.6px;
+  font-weight: 600;
+  color: white;
+}
+
+.sec-two-main-content {
+  margin-left: 122px;
+}
+
+.sec-two-main-content > input {
+  height: 67px;
+  width: 500px;
+  font-size: 20px;
+  font-weight: 600;
+  outline: none;
+  border: none;
+  border-radius: 5px;
+  padding-left: 35px;
+  border-radius: 4.39px;
+}
+
+.sec-two-main-content > input::placeholder {
+  color: #dadada;
+}
+
+.sec-two-main-content > button {
+  height: 67px;
+  padding-left: 52px;
+  padding-right: 53px;
+  background-color: #000;
+  color: #fff;
+  font-weight: 800px;
+  font-size: 22px;
+  margin-left: 11px;
+  border: none;
+  border-radius: 4.39px;
+}
+
+.sec-two-main-content > button:hover {
+  background-color: #000000e0;
+  cursor: pointer;
+  transition: background-color 0.3s ease-in-out;
+}
+
+
+
+
+/* X ---------------------------------- X ---------------------------------- X ---------------------------------- X ---------------------------------- X   */
+
+/* Section 03 */
+
+
+.sec-three {
+  text-align: center;
+}
+
+.sec-three > h2 {
+  font-size: 46.39px;
+  font-weight: 800;
+  padding-bottom: 25px;
+}
+
+.sec-three span {
+  color: #75bf7a;
+}
+
+.sec-three > p {
+  font-size: 23px;
+  font-weight: 500;
+  color: #9e9da2;
+  width: 620px;
+  text-align: center;
+  margin: 0 auto;
+  padding-bottom: 99px;
 }
